@@ -1,3 +1,6 @@
-# Repositorio DEAW
-Este repositorio se utilizará para los ejercicios del módulo DEAW.
-Este repositorio se utilizará para los ejercicios del módulo DEAW.
+### Compañeros de Clase
+| NOMBRE | GITHUB |
+| :--- | :--- |
+| Lucas | https://github.com/LucasitOP/DEAW |
+| Guille | https://github.com/GuilleBT/DEAW |
+| Marcos | https://github.com/marcos290/DEAW |
